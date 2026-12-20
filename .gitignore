@@ -37,3 +37,7 @@ voltra.db
 .idea/
 .DS_Store
 Thumbs.db
+
+# Generated ML artifacts (regenerate: python model/train_model.py)
+model/bill_model.joblib
+data/electricity_data.csv

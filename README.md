@@ -108,9 +108,19 @@ Do not commit production secrets, JWT keys, database credentials, or real househ
 
 The most valuable next proof points are a reproducible train/evaluate command, baseline comparisons, error metrics on held-out synthetic records, a clearly labeled real-bill validation workflow, and a deployment checklist covering secrets, database migrations, and authentication configuration.
 
+## Generated model artifacts
+
+`model/bill_model.joblib` and `data/electricity_data.csv` are generated files and are intentionally not tracked in git. Regenerate them locally with:
+
+```bash
+python model/train_model.py
+```
+
+That command rewrites the dataset (via `data/generate_dataset.py`) and retrains the model pipeline.
+
 ## License
 
-See the repository for the applicable source-code license.
+MIT — see `LICENSE`.
 
 ## Author
 
